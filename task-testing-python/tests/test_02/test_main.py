@@ -1,7 +1,7 @@
 import os
 import pytest
 import tempfile
-from example2.tree_opener import TreeOpener, remove_empty_dirs
+from tree_utils_02.tree_opener import TreeOpener, remove_empty_dirs
 
 
 @pytest.fixture

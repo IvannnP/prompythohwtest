@@ -1,5 +1,5 @@
 import pytest
-from example1.math_functions import add, is_leap_year, days_in_month
+from simple_library_01.math_functions import add, is_leap_year, days_in_month
 
 
 class TestAdd:

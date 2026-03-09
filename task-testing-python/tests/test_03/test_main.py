@@ -1,7 +1,7 @@
 import pytest
 import requests_mock as req_mock
 from unittest.mock import MagicMock, patch
-from example3.weather_adapter import (
+from weather_03.weather_adapter import (
     AccuWeatherService,
     WeatherAdapter,
     WeatherService,
